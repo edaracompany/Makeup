@@ -1,0 +1,438 @@
+.beauty-tips-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f9f5ff 0%, #f2ebff 100%);
+  position: relative;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.beauty-tips-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.1) 0%, transparent 70%);
+}
+
+.beauty-header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.header-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.beauty-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.beauty-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.beauty-subtitle {
+  font-size: 1.2rem;
+  color: #6c757d;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* تنسيقات التبويب */
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: 2px solid #8a2be2;
+  color: #8a2be2;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: linear-gradient(135deg, #8a2be2 0%, #6a11cb 100%);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: 0 auto 60px;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(108, 92, 231, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.tip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(108, 92, 231, 0.15);
+}
+
+.card-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #8a2be2 0%, #6a11cb 100%);
+  color: white;
+  padding: 6px 15px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  z-index: 3;
+}
+
+.card-image-container {
+  position: relative;
+  overflow: hidden;
+  height: 280px;
+}
+
+.before-after-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;
+}
+
+.before-image, .after-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.before-image img, .after-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.after-image {
+  width: 50%;
+  border-right: 3px solid white;
+}
+
+.image-label {
+  position: absolute;
+  bottom: 15px;
+  padding: 5px 12px;
+  background: rgba(138, 43, 226, 0.8);
+  color: white;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.before-image .image-label {
+  left: 15px;
+  background: rgba(106, 17, 203, 0.8);
+}
+
+.after-image .image-label {
+  right: 15px;
+}
+
+.slider {
+  position: absolute;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  outline: none;
+  margin: 0;
+  z-index: 2;
+  cursor: col-resize;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 4px;
+  height: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  cursor: col-resize;
+}
+
+.slider::-moz-range-thumb {
+  width: 4px;
+  height: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  cursor: col-resize;
+  border: none;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.tip-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.tip-category {
+  background: #f0e6ff;
+  color: #6a11cb;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.tip-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ffc107;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.star-icon {
+  color: #ffc107;
+}
+
+.tip-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.tip-description {
+  color: #718096;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  height: 42px;
+  overflow: hidden;
+}
+
+.tip-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tip-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.author-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 0.9rem;
+  color: #6a11cb;
+  font-weight: 600;
+}
+
+.tip-date {
+  font-size: 0.8rem;
+  color: #a0aec0;
+}
+
+/* قسم المكونات */
+.components-section {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.components-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #6a11cb;
+  margin-bottom: 15px;
+}
+
+.components-subtitle {
+  text-align: center;
+  color: #6c757d;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.components-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.component-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(108, 92, 231, 0.1);
+  transition: all 0.3s ease;
+}
+
+.component-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(108, 92, 231, 0.15);
+}
+
+.component-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.component-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.component-content {
+  padding: 20px;
+}
+
+.component-name {
+  font-size: 1.3rem;
+  color: #6a11cb;
+  margin-bottom: 10px;
+}
+
+.component-description {
+  color: #718096;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.component-benefits h5 {
+  color: #2d3748;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.component-benefits ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.component-benefits li {
+  color: #718096;
+  margin-bottom: 5px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.component-benefits li:before {
+  content: "•";
+  color: #8a2be2;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* التصميم المتجاوب */
+@media (max-width: 1024px) {
+  .tips-grid,
+  .components-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .beauty-tips-section {
+    padding: 60px 15px;
+  }
+  
+  .beauty-title {
+    font-size: 2rem;
+  }
+  
+  .beauty-subtitle {
+    font-size: 1rem;
+  }
+  
+  .tabs-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tips-grid,
+  .components-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  
+  .card-image-container {
+    height: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .beauty-title {
+    font-size: 1.7rem;
+  }
+  
+  .card-content {
+    padding: 15px;
+  }
+  
+  .tip-title {
+    font-size: 1.1rem;
+  }
+  
+  .tips-grid,
+  .components-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .component-image {
+    height: 180px;
+  }
+}

@@ -1,0 +1,283 @@
+/* تنسيقات صفحة الدفع */
+.checkout-container {
+  max-width: 1000px;
+  margin: 80px auto 100px;
+  padding: 20px;
+  direction: rtl;
+}
+
+.checkout-content h1 {
+  text-align: center;
+  color: var(--secondary-color);
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.checkout-summary {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: var(--shadow);
+}
+
+.checkout-summary h2 {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--light-purple);
+}
+
+.order-items {
+  margin-bottom: 20px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--gray-color);
+}
+
+.order-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-left: 15px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-details h4 {
+  margin: 0 0 8px 0;
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+.item-details p {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.item-price {
+  font-weight: 600;
+  color: var(--secondary-color);
+  font-size: 16px;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--secondary-color);
+  border-top: 2px solid var(--light-purple);
+}
+
+.payment-methods {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+}
+
+.payment-methods h2 {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--light-purple);
+}
+
+.method-options {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.method-option {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: 2px solid var(--gray-color);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.method-option.active {
+  border-color: var(--primary-color);
+  background-color: rgba(138, 79, 255, 0.05);
+}
+
+.method-option svg {
+  font-size: 32px;
+  color: var(--secondary-color);
+  margin-bottom: 10px;
+}
+
+.method-option span {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.visa-form, .vodafone-form {
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid var(--gray-color);
+  border-radius: 10px;
+  font-size: 16px;
+  transition: var(--transition);
+}
+
+.form-group input:focus {
+  border-color: var(--primary-color);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(138, 79, 255, 0.2);
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.security-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.security-note svg {
+  color: var(--primary-color);
+}
+
+.vodafone-instructions {
+  background-color: rgba(138, 79, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  color: var(--secondary-color);
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.pay-now-btn {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 15px rgba(108, 45, 194, 0.3);
+}
+
+.pay-now-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 45, 194, 0.4);
+}
+
+.payment-success {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.success-icon {
+  font-size: 80px;
+  color: #4BB543;
+  margin-bottom: 20px;
+}
+
+.payment-success h2 {
+  color: var(--secondary-color);
+  margin-bottom: 15px;
+}
+
+.payment-success p {
+  color: var(--text-light);
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.back-to-shopping {
+  padding: 12px 30px;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.back-to-shopping:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(108, 45, 194, 0.3);
+}
+
+/* التكيف مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .checkout-container {
+    margin: 60px auto 120px;
+    padding: 15px;
+  }
+  
+  .method-options {
+    flex-direction: column;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .order-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .order-item img {
+    margin-left: 0;
+    margin-bottom: 15px;
+  }
+  
+  .item-details {
+    margin-bottom: 15px;
+  }
+}
